@@ -1,1 +1,1 @@
-Welcome to the alcofall wiki!
+Home of the alcofall wiki.
